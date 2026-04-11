@@ -1,0 +1,53 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Frontend (Vite / React)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Backend runtime artifacts
+ai-engine/uploads/
+ai-engine/debug/
+*.sqlite3
+
+# Model weights and large binaries (keep local unless intentionally versioned)
+*.onnx
+*.pt
+*.pth
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Build / coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temporary files
+*.tmp
+*.temp
